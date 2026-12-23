@@ -45,7 +45,9 @@ The binary will be at `target/release/openscad-mcp-server`.
 
 Add the server to your Claude Desktop configuration:
 
-**macOS/Linux**: `~/.claude/claude_desktop_config.json`
+**macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
+
+**Linux**: `~/.config/Claude/claude_desktop_config.json`
 
 **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
 
@@ -184,7 +186,10 @@ chmod +x /path/to/openscad-mcp-server  # macOS/Linux
 Verify your Claude Desktop config JSON is valid:
 
 ```bash
-cat ~/.claude/claude_desktop_config.json | jq .
+# Linux
+jq . ~/.config/Claude/claude_desktop_config.json
+# macOS
+jq . ~/Library/Application\ Support/Claude/claude_desktop_config.json
 ```
 
 ### Models not rendering
