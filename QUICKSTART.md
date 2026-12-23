@@ -23,7 +23,8 @@ Your binary is now at: `target/release/openscad-mcp-server`
 
 **Find your config file:**
 
-- **macOS/Linux**: `~/.claude/claude_desktop_config.json`
+- **macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
+- **Linux**: `~/.config/Claude/claude_desktop_config.json`
 - **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
 
 **Edit it to add:**
@@ -91,8 +92,9 @@ The file will be ready at `~/.openscad-mcp/my_cube.stl`
 Create it manually:
 
 ```bash
-mkdir -p ~/.claude
-cat > ~/.claude/claude_desktop_config.json << 'EOF'
+CONFIG_DIR=~/.config/Claude   # macOS: ~/Library/Application\ Support/Claude
+mkdir -p "$CONFIG_DIR"
+cat > "$CONFIG_DIR/claude_desktop_config.json" << 'EOF'
 {
   "mcpServers": {
     "openscad": {

@@ -43,7 +43,10 @@ timeout 2 ./target/release/openscad-mcp-server || true
 **macOS/Linux Config**:
 ```bash
 # Open or create config file
-nano ~/.claude/claude_desktop_config.json
+# Linux
+nano ~/.config/Claude/claude_desktop_config.json
+# macOS
+nano ~/Library/Application\ Support/Claude/claude_desktop_config.json
 ```
 
 **Windows Config** (PowerShell):
@@ -252,7 +255,9 @@ rm old_model_*.scad old_model_*_preview.png
 
 ```bash
 # Option 1: Just remove from Claude config
-# Edit ~/.claude/claude_desktop_config.json and remove the openscad block
+# Edit the config file and remove the openscad block:
+#   Linux: ~/.config/Claude/claude_desktop_config.json
+#   macOS: ~/Library/Application Support/Claude/claude_desktop_config.json
 
 # Option 2: Full removal
 rm -rf ~/.openscad-mcp/
