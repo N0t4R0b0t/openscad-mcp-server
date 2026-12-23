@@ -18,7 +18,13 @@ Cargo.lock
 *.png
 *.stl
 
-# Allow sample designs
+# Designs are private by default; list the shared ones here
+designs/*
+!designs/doorknob_guard/
+!designs/drill_hanger/
+!designs/laptop_stand/
+
+# File types allowed in shared designs
 !designs/**/*.scad
 !designs/**/*.png
 !designs/**/*.jpg

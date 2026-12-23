@@ -147,8 +147,10 @@ The `designs/` folder contains real designs created with this server:
 | Design | Description |
 |--------|-------------|
 | [`designs/doorknob_guard/`](designs/doorknob_guard/) | Toddler-proof door knob cover — parametric, prints in two parts |
+| [`designs/laptop_stand/`](designs/laptop_stand/) | Tilted laptop stand — two mirrored cradles joined by a wood block; defaults fit a 16" MacBook Pro, and the hook also grips thinner laptops |
+| [`designs/drill_hanger/`](designs/drill_hanger/) | Under-shelf hooks for a Black+Decker LD120 drill — front and rear hooks plus a drilling template |
 
-Each design includes the `.scad` source and preview renders from multiple angles.
+Each design includes the `.scad` source and preview renders. The laptop stand and drill hanger also include ready-to-slice `.stl` files.
 
 ## File Locations
 
