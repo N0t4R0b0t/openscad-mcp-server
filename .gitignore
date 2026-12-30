@@ -22,6 +22,7 @@ Cargo.lock
 designs/*
 !designs/doorknob_guard/
 !designs/drill_hanger/
+!designs/gem_treasure/
 !designs/laptop_stand/
 
 # File types allowed in shared designs
@@ -29,6 +30,12 @@ designs/*
 !designs/**/*.png
 !designs/**/*.jpg
 !designs/**/*.stl
+
+# gem_treasure: share only the v2 coins and the files they include
+designs/gem_treasure/*
+!designs/gem_treasure/coins_v2*
+!designs/gem_treasure/v3.scad
+!designs/gem_treasure/europe_map.scad
 
 # Build artifacts
 /dist/

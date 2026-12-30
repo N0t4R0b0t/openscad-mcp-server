@@ -151,8 +151,9 @@ The `designs/` folder contains real designs created with this server:
 | [`designs/doorknob_guard/`](designs/doorknob_guard/) | Toddler-proof door knob cover — parametric, prints in two parts |
 | [`designs/laptop_stand/`](designs/laptop_stand/) | Tilted laptop stand — two mirrored cradles joined by a wood block; defaults fit a 16" MacBook Pro, and the hook also grips thinner laptops |
 | [`designs/drill_hanger/`](designs/drill_hanger/) | Under-shelf hooks for a Black+Decker LD120 drill — front and rear hooks plus a drilling template |
+| [`designs/gem_treasure/`](designs/gem_treasure/) | Play-money coins (euro, escudo and US) sized for a toy treasure chest — one-piece, or front and back halves to glue together |
 
-Each design includes the `.scad` source and preview renders. The laptop stand and drill hanger also include ready-to-slice `.stl` files.
+Each design includes the `.scad` source and preview renders. The laptop stand, drill hanger and coins also include ready-to-slice `.stl` files.
 
 ## File Locations
 
